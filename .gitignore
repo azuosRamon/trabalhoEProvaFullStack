@@ -1,0 +1,9 @@
+node_modules
+fullstack jogos
+# Keep environment variables out of version control
+.env
+.env.test
+.vscode
+/generated/prisma
+
+/src/generated/prisma

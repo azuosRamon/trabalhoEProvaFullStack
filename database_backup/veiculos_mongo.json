@@ -1,0 +1,451 @@
+[
+  {
+    "_id": "6a282a877c30151c9cc54aaf",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2013,
+    "anoModelo": 2014,
+    "preco": 20000,
+    "capa": "uploads/1781017223257-capa.jpg",
+    "galeria": [
+      "uploads/1781017223261-galeria.jpg"
+    ],
+    "userId": "b6de94a6-f50b-4e60-8e49-f52ac189ba07",
+    "recursos": [],
+    "createdAt": "2026-06-09T15:00:23.268Z",
+    "updatedAt": "2026-06-10T01:13:08.672Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a282aea7c30151c9cc54ab3",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2013,
+    "anoModelo": 2014,
+    "preco": 2000,
+    "capa": "uploads/1781017322744-capa.jpg",
+    "galeria": [
+      "uploads/1781017322781-galeria.jpg"
+    ],
+    "userId": "b6de94a6-f50b-4e60-8e49-f52ac189ba07",
+    "recursos": [],
+    "createdAt": "2026-06-09T15:02:02.789Z",
+    "updatedAt": "2026-06-09T15:02:02.789Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a2880ffaaf92a9dbc84d6f1",
+    "modelo": "Onix ltz",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2016,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781039359310-capa.jpg",
+    "galeria": [
+      "uploads/1781039359316-galeria.jpg",
+      "uploads/1781039359316-galeria.jpg",
+      "uploads/1781039359343-galeria.jpg",
+      "uploads/1781039359345-galeria.jpg",
+      "uploads/1781039359347-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [
+      "gnv"
+    ],
+    "createdAt": "2026-06-09T21:09:19.363Z",
+    "updatedAt": "2026-06-10T01:13:43.756Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a28b9af76af77974a875b26",
+    "modelo": "Onix novo",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2020,
+    "anoModelo": 2020,
+    "preco": 54000,
+    "capa": "uploads/1781053870963-capa.webp",
+    "galeria": [
+      "uploads/1781053870969-galeria.jpg",
+      "uploads/1781053870972-galeria.jpg",
+      "uploads/1781053871010-galeria.jpg",
+      "uploads/1781053871015-galeria.jpg"
+    ],
+    "userId": "b6de94a6-f50b-4e60-8e49-f52ac189ba07",
+    "recursos": [
+      "4 portas",
+      "gnv",
+      "unico dono"
+    ],
+    "createdAt": "2026-06-10T01:11:11.076Z",
+    "updatedAt": "2026-06-10T01:11:11.076Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a28bf2576af77974a875b4b",
+    "modelo": "PCX",
+    "categoria": "Moto",
+    "marca": "Honda",
+    "anoFabricado": 2021,
+    "anoModelo": 2022,
+    "preco": 26000,
+    "capa": "uploads/1781055292982-capa.webp",
+    "galeria": [
+      "uploads/1781055269592-galeria.jpg",
+      "uploads/1781055269593-galeria.jpg"
+    ],
+    "userId": "ee0a27a6-5841-47f1-90df-840609fb34fa",
+    "recursos": [
+      "unico dono",
+      "10 mil km"
+    ],
+    "createdAt": "2026-06-10T01:34:29.609Z",
+    "updatedAt": "2026-06-10T01:34:53.004Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a3359917b177fe716f91111",
+    "modelo": "Fan",
+    "categoria": "Moto",
+    "marca": "Honda",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 20000,
+    "capa": null,
+    "galeria": [],
+    "userId": "b6de94a6-f50b-4e60-8e49-f52ac189ba07",
+    "recursos": [
+      "unico dono"
+    ],
+    "createdAt": "2026-06-18T02:36:01.007Z",
+    "updatedAt": "2026-06-18T02:36:01.007Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a3359ef7b177fe716f91115",
+    "modelo": "Bross 160",
+    "categoria": "Moto",
+    "marca": "Honda",
+    "anoFabricado": 2020,
+    "anoModelo": 2020,
+    "preco": 30000,
+    "capa": "uploads/1781750255146-capa.png",
+    "galeria": [],
+    "userId": "b6de94a6-f50b-4e60-8e49-f52ac189ba07",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:37:35.187Z",
+    "updatedAt": "2026-06-18T02:37:35.187Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a217b177fe716f91119",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781750305673-capa.jpg",
+    "galeria": [
+      "uploads/1781750305679-galeria.jpg",
+      "uploads/1781750305679-galeria.jpg",
+      "uploads/1781750305715-galeria.jpg",
+      "uploads/1781750305716-galeria.jpg",
+      "uploads/1781750305724-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:38:25.733Z",
+    "updatedAt": "2026-06-18T02:38:25.733Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a237b177fe716f9111b",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781750307125-capa.jpg",
+    "galeria": [
+      "uploads/1781750307142-galeria.jpg",
+      "uploads/1781750307143-galeria.jpg",
+      "uploads/1781750307186-galeria.jpg",
+      "uploads/1781750307187-galeria.jpg",
+      "uploads/1781750307197-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:38:27.215Z",
+    "updatedAt": "2026-06-18T02:38:27.215Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a237b177fe716f9111d",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781750307297-capa.jpg",
+    "galeria": [
+      "uploads/1781750307308-galeria.jpg",
+      "uploads/1781750307309-galeria.jpg",
+      "uploads/1781750307337-galeria.jpg",
+      "uploads/1781750307341-galeria.jpg",
+      "uploads/1781750307346-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:38:27.355Z",
+    "updatedAt": "2026-06-18T02:38:27.355Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a237b177fe716f9111f",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781750307434-capa.jpg",
+    "galeria": [
+      "uploads/1781750307440-galeria.jpg",
+      "uploads/1781750307441-galeria.jpg",
+      "uploads/1781750307465-galeria.jpg",
+      "uploads/1781750307468-galeria.jpg",
+      "uploads/1781750307471-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:38:27.481Z",
+    "updatedAt": "2026-06-18T02:38:27.481Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a237b177fe716f91121",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781750307605-capa.jpg",
+    "galeria": [
+      "uploads/1781750307612-galeria.jpg",
+      "uploads/1781750307612-galeria.jpg",
+      "uploads/1781750307641-galeria.jpg",
+      "uploads/1781750307642-galeria.jpg",
+      "uploads/1781750307652-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:38:27.661Z",
+    "updatedAt": "2026-06-18T02:38:27.661Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a237b177fe716f91123",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781750307773-capa.jpg",
+    "galeria": [
+      "uploads/1781750307780-galeria.jpg",
+      "uploads/1781750307781-galeria.jpg",
+      "uploads/1781750307820-galeria.jpg",
+      "uploads/1781750307824-galeria.jpg",
+      "uploads/1781750307829-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:38:27.837Z",
+    "updatedAt": "2026-06-18T02:38:27.837Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a237b177fe716f91125",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781750307923-capa.jpg",
+    "galeria": [
+      "uploads/1781750307928-galeria.jpg",
+      "uploads/1781750307928-galeria.jpg",
+      "uploads/1781750307962-galeria.jpg",
+      "uploads/1781750307963-galeria.jpg",
+      "uploads/1781750307973-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:38:27.983Z",
+    "updatedAt": "2026-06-18T02:38:27.983Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a247b177fe716f91127",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781750308072-capa.jpg",
+    "galeria": [
+      "uploads/1781750308077-galeria.jpg",
+      "uploads/1781750308077-galeria.jpg",
+      "uploads/1781750308110-galeria.jpg",
+      "uploads/1781750308111-galeria.jpg",
+      "uploads/1781750308117-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:38:28.122Z",
+    "updatedAt": "2026-06-18T02:38:28.122Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a247b177fe716f91129",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781750308193-capa.jpg",
+    "galeria": [
+      "uploads/1781750308204-galeria.jpg",
+      "uploads/1781750308205-galeria.jpg",
+      "uploads/1781750308236-galeria.jpg",
+      "uploads/1781750308241-galeria.jpg",
+      "uploads/1781750308245-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:38:28.254Z",
+    "updatedAt": "2026-06-18T02:38:28.254Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a697b177fe716f9112d",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781750377081-capa.jpg",
+    "galeria": [
+      "uploads/1781750377098-galeria.jpg",
+      "uploads/1781750377098-galeria.jpg",
+      "uploads/1781750377145-galeria.jpg",
+      "uploads/1781750377148-galeria.jpg",
+      "uploads/1781750377165-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:39:37.176Z",
+    "updatedAt": "2026-06-18T02:39:37.176Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a6a7b177fe716f9112f",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781750377932-capa.jpg",
+    "galeria": [
+      "uploads/1781750377952-galeria.jpg",
+      "uploads/1781750377953-galeria.jpg",
+      "uploads/1781750377988-galeria.jpg",
+      "uploads/1781750378030-galeria.jpg",
+      "uploads/1781750378038-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:39:38.048Z",
+    "updatedAt": "2026-06-18T02:39:38.048Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a6a7b177fe716f91131",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 35000,
+    "capa": "uploads/1781750378832-capa.jpg",
+    "galeria": [
+      "uploads/1781750378838-galeria.jpg",
+      "uploads/1781750378838-galeria.jpg",
+      "uploads/1781750378868-galeria.jpg",
+      "uploads/1781750378868-galeria.jpg",
+      "uploads/1781750378872-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:39:38.898Z",
+    "updatedAt": "2026-06-18T02:39:38.898Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335a717b177fe716f91133",
+    "modelo": "Onix lt",
+    "categoria": "Carro",
+    "marca": "Chevrolet",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 20000,
+    "capa": "uploads/1781750385784-capa.jpg",
+    "galeria": [
+      "uploads/1781750385792-galeria.jpg",
+      "uploads/1781750385792-galeria.jpg",
+      "uploads/1781750385832-galeria.jpg",
+      "uploads/1781750385832-galeria.jpg",
+      "uploads/1781750385839-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:39:45.846Z",
+    "updatedAt": "2026-06-18T02:39:45.846Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a335c047b177fe716f91139",
+    "modelo": "Palio",
+    "categoria": "Carro",
+    "marca": "Fiat",
+    "anoFabricado": 2015,
+    "anoModelo": 2016,
+    "preco": 20000,
+    "capa": "uploads/1781750788135-capa.jpg",
+    "galeria": [
+      "uploads/1781750788139-galeria.jpg",
+      "uploads/1781750788139-galeria.jpg",
+      "uploads/1781750788166-galeria.jpg",
+      "uploads/1781750788166-galeria.jpg",
+      "uploads/1781750788171-galeria.webp"
+    ],
+    "userId": "9696c544-41b5-46ef-9348-96560daabca9",
+    "recursos": [],
+    "createdAt": "2026-06-18T02:46:28.180Z",
+    "updatedAt": "2026-06-18T02:46:28.180Z",
+    "__v": 0
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "_id": "6a333ed7545d8e0acd4f29b8",
+    "nome": "Lacoste",
+    "categoria": "Vestuário",
+    "anoOrigem": 1933,
+    "descricao": "A Lacoste foi fundada na França em 1933 pelo tenista campeão René Lacoste e pelo empresário André Gillier. ",
+    "capa": "uploads/1781743319347-capa.png",
+    "userId": "b6de94a6-f50b-4e60-8e49-f52ac189ba07",
+    "recursos": [
+      "tenis",
+      "sapatos",
+      "camisas",
+      "calças",
+      "bones",
+      "luvas"
+    ],
+    "createdAt": "2026-06-18T00:41:59.371Z",
+    "updatedAt": "2026-06-18T00:41:59.371Z",
+    "__v": 0
+  }
+]

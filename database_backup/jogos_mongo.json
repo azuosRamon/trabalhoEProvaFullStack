@@ -1,0 +1,104 @@
+[
+  {
+    "galeria": [],
+    "_id": "6a15c89d96d7cf1d43d46d5d",
+    "nome": "God of war",
+    "genero": "teste",
+    "plataforma": "Tete",
+    "preco": 400,
+    "capa": null,
+    "userId": "a9feaece-9a97-42c7-84ca-a000a4a5a545",
+    "recursos": [],
+    "createdAt": "2026-05-26T16:21:49.915Z",
+    "updatedAt": "2026-05-26T16:21:49.915Z",
+    "__v": 0
+  },
+  {
+    "galeria": [],
+    "_id": "6a15c8f696d7cf1d43d46d63",
+    "nome": "God of war 3",
+    "genero": "teste",
+    "plataforma": "Ps5",
+    "preco": 400,
+    "capa": "uploads/1779812598183-capa.jpg",
+    "userId": "a9feaece-9a97-42c7-84ca-a000a4a5a545",
+    "recursos": [],
+    "createdAt": "2026-05-26T16:23:18.188Z",
+    "updatedAt": "2026-05-26T16:23:18.188Z",
+    "__v": 0
+  },
+  {
+    "galeria": [],
+    "_id": "6a18ef53d4f28c6f14be3581",
+    "nome": "God of war 3",
+    "genero": "teste",
+    "plataforma": "Ps5",
+    "preco": 400,
+    "capa": "uploads/1780019027452-capa.jpg",
+    "userId": "7c77743b-8282-43f7-853b-4fdf417df421",
+    "recursos": [],
+    "createdAt": "2026-05-29T01:43:47.465Z",
+    "updatedAt": "2026-05-29T01:43:47.465Z",
+    "__v": 0
+  },
+  {
+    "galeria": [],
+    "_id": "6a18f4fe8d9adf96b496be70",
+    "nome": "God of war 3",
+    "genero": "teste",
+    "plataforma": "Ps5",
+    "preco": 400,
+    "capa": "uploads/1780020478778-capa.jpg",
+    "userId": "7c77743b-8282-43f7-853b-4fdf417df421",
+    "recursos": [],
+    "createdAt": "2026-05-29T02:07:58.796Z",
+    "updatedAt": "2026-05-29T02:07:58.796Z",
+    "__v": 0
+  },
+  {
+    "galeria": [],
+    "_id": "6a1ae9d19e64d1da4955bd04",
+    "nome": "God of war 3",
+    "genero": "teste",
+    "plataforma": "Ps5",
+    "preco": 150,
+    "capa": "uploads/1780148689306-capa.jpg",
+    "userId": "7c77743b-8282-43f7-853b-4fdf417df421",
+    "recursos": [],
+    "createdAt": "2026-05-30T13:44:49.328Z",
+    "updatedAt": "2026-05-30T13:44:49.328Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a233e097d1278cabdf768b5",
+    "nome": "Minecraft",
+    "genero": "criar",
+    "plataforma": "Xbox",
+    "preco": 1000,
+    "capa": "uploads/1780694537544-capa.jpg",
+    "galeria": [
+      "uploads/1780694537546-galeria.jpg"
+    ],
+    "userId": "a9feaece-9a97-42c7-84ca-a000a4a5a545",
+    "recursos": [],
+    "createdAt": "2026-06-05T21:22:17.581Z",
+    "updatedAt": "2026-06-05T21:22:17.581Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a233e2e7d1278cabdf768b7",
+    "nome": "Gta 6",
+    "genero": "aventura",
+    "plataforma": "Todos",
+    "preco": 2000,
+    "capa": "uploads/1780694574699-capa.jpg",
+    "galeria": [
+      "uploads/1780694574702-galeria.jpg"
+    ],
+    "userId": "a9feaece-9a97-42c7-84ca-a000a4a5a545",
+    "recursos": [],
+    "createdAt": "2026-06-05T21:22:54.715Z",
+    "updatedAt": "2026-06-05T21:22:54.715Z",
+    "__v": 0
+  }
+]
